@@ -21,5 +21,5 @@ This Repo will demonstrate the Energy and Bill Prediction Solutions by developin
 The design is mostly serverless Lambda functions and Step Functions, leveraging ML services like AWS SageMaker and Data Lake services like AWS Glue, S3, Athena, and DynamoDB. 
 
 ## Architecture
-
+![](https://github.com/dhawalkp/EnergyPredictionAWS/blob/master/Octank_energy_DataLake_ML_API_GW_Arch_final-2.png)
 
