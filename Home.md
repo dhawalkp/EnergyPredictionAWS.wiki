@@ -2,7 +2,7 @@ Welcome to the Energy Prediction using AWS wiki!
 
 ## Background
 
-Electric and Gas Utility provider companies are deploying Advanced Metering Infrastructure (AMI) that includes Smart meters at the customer premises for better Power and Utility Consumption tracking, Get Insights into the usage trends, predict future capacity needs to better manage supply and demands, increase the reliability of the services by reducing power and utility supply outages, predict energy consumptions for consumers and many more and thus providing greater user experience. 
+Electric and Gas Utility provider companies are deploying [Advanced Metering Infrastructure (AMI)](https://www.energy.gov/sites/prod/files/2016/12/f34/AMI%20Summary%20Report_09-26-16.pdf) that includes Smart meters at the customer premises for better Power and Utility Consumption tracking, Get Insights into the usage trends, predict future capacity needs to better manage supply and demands, increase the reliability of the services by reducing power and utility supply outages, predict energy consumptions for consumers and many more and thus providing greater user experience. 
 
 The AWS value proposition and the agility that such companies would gain by moving to the AWS Cloud is huge in terms of breadth and the depth of services enabling such customers to achieve the success in providing their end consumers with above capabilities and become extremely customer obsessed.
 
