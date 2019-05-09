@@ -1,5 +1,7 @@
 Welcome to the Energy Prediction using AWS wiki!
 
+_Disclaimer: This code must not be used for production use as is. This sample is developed only to educate the users in using some of the features of the AWS in developing the solution. This is my personal github location and is maintained solely by me. This is not the official AWS Open source repository._
+
 ## Background
 
 Electric and Gas Utility provider companies are deploying [Advanced Metering Infrastructure (AMI)](https://www.energy.gov/sites/prod/files/2016/12/f34/AMI%20Summary%20Report_09-26-16.pdf) that includes Smart meters at the customer premises for better Power and Utility Consumption tracking, Get Insights into the usage trends, predict future capacity needs to better manage supply and demands, increase the reliability of the services by reducing power and utility supply outages, predict energy consumptions for consumers and many more and thus providing greater user experience. 
