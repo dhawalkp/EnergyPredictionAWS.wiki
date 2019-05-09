@@ -23,3 +23,26 @@ The design is mostly serverless Lambda functions and Step Functions, leveraging 
 ## Architecture
 ![](https://github.com/dhawalkp/EnergyPredictionAWS/blob/master/Octank_energy_DataLake_ML_API_GW_Arch_final-2.png)
 
+## Data Preparation
+
+COMING SOON!
+
+## Feature Engineering
+
+COMING SOON!
+
+## Training
+
+COMING SOON!
+
+## Testing
+
+COMING SOON!
+
+## Creating Inference Endpoints
+
+COMING SOON!
+
+## Exposing the Inference Endpoints using RESTful API
+
+COMING SOON!
